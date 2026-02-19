@@ -25,7 +25,7 @@ public class Main {
         {
             shippingPrice = itemPrice * SHIPPING_COST;
             itemPrice = itemPrice + shippingPrice;
-            System.out.println("Your total plus shipping is" + itemPrice + ".");
+            System.out.println("Your total plus shipping is " + itemPrice + ".");
 
 
         }
